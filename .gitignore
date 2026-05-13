@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型文件（太大，不传）
+*.pt
+*.pth
+
+# 数据集（不传，README里写下载方式）
+data/
+
+# IDE
+.idea/
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db
