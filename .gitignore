@@ -3,11 +3,11 @@ __pycache__/
 *.pyc
 *.pyo
 
-# 模型文件（太大，不传）
+# 模型文件
 *.pt
 *.pth
 
-# 数据集（不传，README里写下载方式）
+# 数据集
 data/
 
 # IDE
